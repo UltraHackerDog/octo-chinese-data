@@ -1,6 +1,6 @@
 # Licences
 
-This repository puts together work from four places. Each keeps its own terms.
+This repository puts together work from five places. Each keeps its own terms.
 
 ## words/
 
@@ -26,5 +26,14 @@ This repository puts together work from four places. Each keeps its own terms.
   Technology Co., Ltd., under the Arphic Public License. The licence is in
   `strokes/ARPHICPL.TXT` and has to stay with every copy, unaltered. How and
   when the data was changed is at the top of `strokes/strokes.json`.
+
+## sentences/
+
+- **The sentences and translations** come from Tatoeba (https://tatoeba.org),
+  each by the author named in its row, under the Creative Commons Attribution
+  2.0 France licence: https://creativecommons.org/licenses/by/2.0/fr/
+  None was changed. A few translations were released by their authors under
+  CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); their rows say
+  so.
 
 There is no warranty for any of it.

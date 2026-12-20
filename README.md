@@ -1,17 +1,20 @@
 # The open data behind Octo Chinese
 
-Two sets of data that the app Octo Chinese is built from, published because
-the work they are made from asks for it: the words of the HSK vocabulary list
-with English meanings, and the stroke order of the characters in those words.
+Data that the app Octo Chinese is built from, published because the work it
+is made from asks for it: the words of the HSK vocabulary list with English
+meanings, the stroke order of the characters in those words, and the example
+sentences from Tatoeba with the name of everyone who wrote or translated one.
 
 | Folder | What it holds | Licence |
 |---|---|---|
 | `words/` | 11,000 words of the HSK list (syllabus of November 2025) with level, reading, part of speech, traditional form and English meanings | CC BY-SA 4.0 for what comes from CC-CEDICT |
 | `strokes/` | The stroke order of 3,088 characters, each stroke as a line of points | Arphic Public License |
+| `sentences/` | 3,720 example sentences with their translations, authors and links | CC BY 2.0 France; a few translations CC0 1.0 |
 
 `LICENSE.md` says exactly which licence covers which part. This is not an
-official publication, and the exam body does not endorse it. The app's code,
-its example sentences and its recordings are not here.
+official publication, and neither the exam body nor anyone named here endorses
+it. The app's code, its recordings, and the sentences written for the app
+itself are not here.
 
 ## The words
 
@@ -84,3 +87,14 @@ No stroke was redrawn, reordered, added or removed.
 
 Nobody has compared the stroke orders with a published standard, and which
 country's standard they follow was not looked up.
+
+## The sentences
+
+`sentences/sentences.csv` has 3,720 Chinese sentences, each with an
+English translation. They come from Tatoeba, https://tatoeba.org, where
+432 people wrote or translated them. Thank you.
+
+Each row names the words of the list the sentence stands beside in the app,
+the sentence and its translation, and for both the author's user name on
+Tatoeba, the sentence's page there and the licence. **No sentence was changed.**
+A program picked them; nobody has read them all one by one.
